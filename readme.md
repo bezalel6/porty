@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/portio.svg)](https://www.npmjs.com/package/portio)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Windows Only](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/bezalel6/portio)
+[![Windows Only](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/RNDev666/portio)
 
 A beautiful terminal UI for managing processes on network ports. Quickly identify and kill processes occupying your development ports with style.
 
@@ -117,7 +117,7 @@ Dev mode focuses on commonly used development ports:
 ## Development
 
 ```bash
-git clone https://github.com/bezalel6/portio.git
+git clone https://github.com/RNDev666/portio.git
 cd portio
 npm install
 npm run build

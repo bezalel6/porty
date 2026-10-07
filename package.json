@@ -6,11 +6,12 @@
 	"author": "bezalel6",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bezalel6/portio.git"
+		"url": "git+https://github.com/RNDev666/portio.git"
 	},
-	"homepage": "https://github.com/bezalel6/portio#readme",
+	"homepage": "https://github.com/RNDev666/portio#readme",
+	"funding": "https://ko-fi.com/rndev666",
 	"bugs": {
-		"url": "https://github.com/bezalel6/portio/issues"
+		"url": "https://github.com/RNDev666/portio/issues"
 	},
 	"keywords": [
 		"port",
